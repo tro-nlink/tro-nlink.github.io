@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /cgi-bin
+site: https://tro-nlink.github.io/sitemap.xml
